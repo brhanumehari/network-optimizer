@@ -26,10 +26,11 @@ Here is a professional README.md file for your network-optimizer repository. You
 
 ### One-Line Install (Recommended)
 
-```bash
+```----
+bash
 curl -s https://raw.githubusercontent.com/brhanumehari/network-optimizer/main/network_optimizer.sh -o ~/network_optimizer.sh && chmod +x ~/network_optimizer.sh && ./network_optimizer.sh
 ```
-
+----
 Manual Install
 
 ```bash
